@@ -1575,6 +1575,15 @@
     "super_area": "optimize"
   },
   {
+    "title": "helping.io Model Prices",
+    "url": "https://helping.io/models/",
+    "verified_on": "2026-12-08",
+    "stale_after": "2027-03-08",
+    "category": "routing-model-selection",
+    "kind": "company",
+    "super_area": "optimize"
+  },
+  {
     "title": "OrcaRouter",
     "url": "https://arxiv.org/abs/2605.30736",
     "verified_on": "2026-09-29",
